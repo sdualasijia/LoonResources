@@ -27,10 +27,6 @@ DOMAIN-SUFFIX,rmedphk.com
 DOMAIN-SUFFIX,rqqakqyn.com
 DOMAIN-SUFFIX,wmvbo.com
 
-# 电影天堂 API / 图片（国内 IP，直连；媒体 CDN 见 dytt-media.lsr）
-DOMAIN-SUFFIX,dyttzyapi.com
-DOMAIN-SUFFIX,dytt-tupian.com
-
 # 暴风资源等解析到海外 IP 的采集源 CDN
 DOMAIN-SUFFIX,fengbao14.com
 DOMAIN-SUFFIX,abfedgecanme.com
