@@ -27,6 +27,11 @@ DOMAIN-SUFFIX,rmedphk.com
 DOMAIN-SUFFIX,rqqakqyn.com
 DOMAIN-SUFFIX,wmvbo.com
 
+# 非凡资源（阿里云 CN 媒体 CDN；API 与 fffcdn 海外媒体保持走代理）
+DOMAIN-SUFFIX,ffzy-play9.com
+DOMAIN-SUFFIX,ffzy-online6.com
+DOMAIN-SUFFIX,ffzy-plays.com
+
 # 暴风资源等解析到海外 IP 的采集源 CDN
 DOMAIN-SUFFIX,fengbao14.com
 DOMAIN-SUFFIX,abfedgecanme.com
