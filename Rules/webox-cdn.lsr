@@ -17,6 +17,16 @@ DOMAIN-SUFFIX,lfthirtytwo.com
 DOMAIN-SUFFIX,alzcname.com
 DOMAIN-SUFFIX,lzp261118.com
 
+# 瓜子（API 域名随机轮换 + 媒体 CDN；API 与媒体都要国内直连，否则播放地址 403）
+DOMAIN-SUFFIX,anctjd.com
+DOMAIN-SUFFIX,uozvr.com
+DOMAIN-SUFFIX,w32z7vtd.com
+DOMAIN-SUFFIX,6a7nnf7.com
+DOMAIN-SUFFIX,umygrx3.com
+DOMAIN-SUFFIX,rmedphk.com
+DOMAIN-SUFFIX,rqqakqyn.com
+DOMAIN-SUFFIX,wmvbo.com
+
 # 电影天堂（媒体域名解析到海外；API 与图片为国内，一并直连）
 DOMAIN-SUFFIX,dyttzyv.com
 DOMAIN-SUFFIX,dyttzyapi.com
