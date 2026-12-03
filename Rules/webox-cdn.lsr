@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,wmvbo.com
 
 # 电影天堂（dytt-cine / dytt-cinema / dytt-kan / dyttplay1 / dytttcdn / dyttzyv 等域名繁多且常换）
 DOMAIN-KEYWORD,dytt
+DOMAIN-SUFFIX,dyttzyapi.com
 
 # 暴风资源等解析到海外 IP 的采集源 CDN
 DOMAIN-SUFFIX,fengbao14.com
