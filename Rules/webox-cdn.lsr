@@ -1,0 +1,23 @@
+# NAME: WeBox CMS CDN
+# AUTHOR: sdualasijia
+# REPO: https://github.com/sdualasijia/LoonResources
+# UPDATED: 2026-12-03
+# DESCRIPTION: WeBox 采集源（量子资源等）媒体 CDN 直连。这些域名常解析到海外 IP，
+#              走代理时会被 CDN 按海外 IP 地域拦截并返回 404。
+# USAGE: [Remote Rule] 中添加
+#        https://cdn.jsdelivr.net/gh/sdualasijia/LoonResources@main/Rules/webox-cdn.lsr, policy=DIRECT, tag=WeBox CDN, enabled=true
+
+# 量子资源 lz 家族（CDN 域名频繁更换，用关键字覆盖；lzv 覆盖 lzv34/lzv40 等）
+DOMAIN-KEYWORD,lzcdn
+DOMAIN-KEYWORD,cdnlz
+DOMAIN-KEYWORD,lz-cdn
+DOMAIN-KEYWORD,lzv
+DOMAIN-SUFFIX,lz15uu.com
+DOMAIN-SUFFIX,lfthirtytwo.com
+DOMAIN-SUFFIX,alzcname.com
+DOMAIN-SUFFIX,lzp261118.com
+
+# 其他解析到海外 IP 的采集源 CDN
+DOMAIN-SUFFIX,play.dyttzyv.com
+DOMAIN-SUFFIX,fengbao14.com
+DOMAIN-SUFFIX,abfedgecanme.com
