@@ -1,0 +1,139 @@
+# AI 分流规则（自托管合并版）
+# 生成日期: 2026-12-08
+# 数据来源:
+#   1. kelee.one AI.lsr 镜像快照 2025-07-11 (https://github.com/mihoyo-typ/KeleeOne)
+#   2. blackmatrix7/ios_rule_script (OpenAI/Anthropic/Claude/Gemini/BardAI/Copilot/Civitai/aiXcoder)
+#   3. 本地配置补充规则
+# 说明: 已剔除 auth0/stripe/sentry/segment 等共享基础设施域名及宽泛 IP-ASN 规则，避免非 AI 流量误分流
+# 引用: https://raw.githubusercontent.com/sdualasijia/LoonResources/main/Rules/AI.lsr
+
+# ChatGPT / OpenAI
+AND, ((DOMAIN-KEYWORD, chatgpt-async-webps-prod-), (DOMAIN-SUFFIX, webpubsub.azure.com))
+AND, ((DOMAIN-KEYWORD, openaicom-api-), (DOMAIN-SUFFIX, azurefd.net))
+DOMAIN, chatgpt.livekit.cloud
+DOMAIN, host.livekit.cloud
+DOMAIN, turn.livekit.cloud
+DOMAIN, openai.com.cdn.cloudflare.net
+DOMAIN, chat.openai.com.cdn.cloudflare.net
+DOMAIN, openaiapi-site.azureedge.net
+DOMAIN, openaicomproductionae4b.blob.core.windows.net
+DOMAIN, production-openaicom-storage.azureedge.net
+DOMAIN, openai-api.arkoselabs.com
+DOMAIN, client-api.arkoselabs.com
+DOMAIN-SUFFIX, openai.com
+DOMAIN-SUFFIX, chatgpt.com
+DOMAIN-SUFFIX, chat.com
+DOMAIN-SUFFIX, ai.com
+DOMAIN-SUFFIX, sora.com
+DOMAIN-SUFFIX, oaistatic.com
+DOMAIN-SUFFIX, oaiusercontent.com
+DOMAIN-SUFFIX, openaicom.imgix.net
+DOMAIN-KEYWORD, openai
+
+# Copilot / Bing AI
+DOMAIN, api.githubcopilot.com
+DOMAIN, copilot-proxy.githubusercontent.com
+DOMAIN, copilot.microsoft.com
+DOMAIN, sydney.bing.com
+DOMAIN, www.bing.com
+DOMAIN-SUFFIX, githubcopilot.com
+DOMAIN-SUFFIX, edgeservices.bing.com
+DOMAIN-SUFFIX, services.bingapis.com
+
+# Gemini / Google AI
+DOMAIN, ai.google.dev
+DOMAIN, aida.googleapis.com
+DOMAIN, aistudio.google.com
+DOMAIN, alkalicore-pa.clients6.google.com
+DOMAIN, alkalimakersuite-pa.clients6.google.com
+DOMAIN, geller-pa.googleapis.com
+DOMAIN, generativelanguage.googleapis.com
+DOMAIN, makersuite.google.com
+DOMAIN, proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX, gemini.google.com
+DOMAIN-SUFFIX, bard.google.com
+DOMAIN-SUFFIX, deepmind.com
+DOMAIN-SUFFIX, deepmind.google
+DOMAIN-SUFFIX, generativeai.google
+DOMAIN-SUFFIX, ai.studio
+DOMAIN-SUFFIX, gemma.ai
+DOMAIN-SUFFIX, antigravity-unleash.goog
+DOMAIN-SUFFIX, antigravity.google
+DOMAIN-SUFFIX, notebooklm.google.com
+DOMAIN-SUFFIX, notebooklm.google
+DOMAIN-SUFFIX, labs.google
+DOMAIN-SUFFIX, jules.google
+DOMAIN-SUFFIX, colab.research.google.com
+
+# Claude / Anthropic
+DOMAIN, servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX, anthropic.com
+DOMAIN-SUFFIX, claude.ai
+DOMAIN-SUFFIX, claude.com
+DOMAIN-SUFFIX, claudeusercontent.com
+IP-CIDR, 160.79.104.0/23, no-resolve
+IP-CIDR6, 2607:6bc0::/48, no-resolve
+
+# Grok / xAI
+DOMAIN-SUFFIX, x.ai
+DOMAIN-SUFFIX, grok.com
+
+# Perplexity
+DOMAIN-SUFFIX, perplexity.ai
+DOMAIN-SUFFIX, perplexity.com
+DOMAIN-SUFFIX, pplx.ai
+
+# Mistral
+DOMAIN-SUFFIX, mistral.ai
+
+# Meta AI
+DOMAIN, imagine.meta.com
+DOMAIN-SUFFIX, meta.ai
+
+# JetBrains AI
+DOMAIN-SUFFIX, grazie.ai
+DOMAIN-SUFFIX, grazie.aws.intellij.net
+DOMAIN-SUFFIX, jetbrains.ai
+
+# Trae
+DOMAIN, trae-api-sg.mchost.guru
+DOMAIN-SUFFIX, trae.ai
+
+# AI 编程工具
+DOMAIN-SUFFIX, cursor.com
+DOMAIN-SUFFIX, cursor.sh
+DOMAIN-SUFFIX, codeium.com
+DOMAIN-SUFFIX, windsurf.com
+DOMAIN-SUFFIX, augmentcode.com
+DOMAIN-SUFFIX, tabnine.com
+DOMAIN-SUFFIX, aixcoder.com
+DOMAIN-SUFFIX, nnthink.com
+
+# 其他 AI 服务
+DOMAIN-SUFFIX, openrouter.ai
+DOMAIN-SUFFIX, groq.com
+DOMAIN-SUFFIX, cohere.com
+DOMAIN-SUFFIX, cohere.ai
+DOMAIN-SUFFIX, huggingface.co
+DOMAIN-SUFFIX, hf.co
+DOMAIN-SUFFIX, hf.space
+DOMAIN-SUFFIX, replicate.com
+DOMAIN-SUFFIX, together.xyz
+DOMAIN-SUFFIX, poe.com
+DOMAIN-SUFFIX, manus.im
+DOMAIN-SUFFIX, character.ai
+DOMAIN-SUFFIX, civitai.com
+DOMAIN-SUFFIX, dify.ai
+DOMAIN-SUFFIX, ollama.com
+
+# AI 生图 / 音视频
+DOMAIN-SUFFIX, midjourney.com
+DOMAIN-SUFFIX, suno.com
+DOMAIN-SUFFIX, suno.ai
+DOMAIN-SUFFIX, elevenlabs.io
+DOMAIN-SUFFIX, runwayml.com
+DOMAIN-SUFFIX, lumalabs.ai
+DOMAIN-SUFFIX, stability.ai
+DOMAIN-SUFFIX, clipdrop.co
+DOMAIN-SUFFIX, pika.art
+DOMAIN-SUFFIX, ideogram.ai
