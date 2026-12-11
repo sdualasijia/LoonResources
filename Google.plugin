@@ -1,0 +1,31 @@
+#!name = 🔍 Google 搜索重定向 (Loon)
+#!desc = 强制将 Google 地区域名 (google.cn, g.cn, google.com.hk, google.co.jp) 302 重定向至全球官网 google.com，解决 iOS Safari 默认搜索跳转及地区限制，保留搜索参数，原生 302 零脚本、零功耗。
+#!author = Antigravity
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+#!tag = 重定向, Google
+#!system = iOS,iPadOS,macOS
+#!system_version = 15
+#!date = 2026-10-31 15:50:00
+
+[Rule]
+# 保证 g.cn 走代理握手，避免国内直连阻断导致 MitM 重定向失败
+DOMAIN-SUFFIX,g.cn,PROXY
+
+[Rewrite]
+# 1. 访问首页时强制重定向至 NCR (No Country Redirect)，杜绝反向跳回香港站死循环
+^https?:\/\/(www\.)?google\.com\.hk\/?$ https://www.google.com/ncr 302
+
+# 2. 搜索及其它所有子路径无缝重定向至 google.com（保留所有查询参数与 path）
+^https?:\/\/(www\.)?google\.com\.hk https://www.google.com 302
+
+# 3. 解决中国大陆 Safari 默认搜索及访问 google.cn / g.cn 时自动重定向到 google.com（保留查询参数）
+^https?:\/\/(www\.)?(g|google)\.cn https://www.google.com 302
+
+# 4. 谷歌地图重定向至国际版
+^https?:\/\/(ditu|maps)\.google\.cn https://maps.google.com 302
+
+# 5. 日本地区域名重定向至全球站
+^https?:\/\/(www\.)?google\.co\.jp https://www.google.com 302
+
+[MITM]
+hostname = *.google.cn, google.cn, *.g.cn, g.cn, *.google.com.hk, google.com.hk, *.google.co.jp, google.co.jp
